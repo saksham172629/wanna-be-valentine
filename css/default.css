@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:opsz,wght@14..32,500&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(to right, rgb(7, 7, 7), rgb(12, 12, 12)), url("../img/heartbg.png?v=1");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-size: 12px;
+    overflow-x: hidden;
+    font-family: "Inter", serif;
+    color: #fff !important;
+}
+
+@media (max-width: 768px) {
+    body {
+        min-height: auto;
+        background-attachment: scroll;
+        padding: 0;
+    }
+}
+
+#words {
+    font-family: "Poppins", sans-serif;
+}
+
+canvas {
+    display: block;
+}
+
+#fireworks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    background: transparent;
+}
+
+#mainDiv {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 100vh;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+    #mainDiv {
+        flex-direction: column;
+        min-height: auto;
+        gap: 20px;
+        padding: 15px;
+    }
+}
+
+#content {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    #content {
+        flex-direction: column;
+        margin-top: 10px;
+        gap: 20px;
+    }
+}
+
+#loveHeart {
+    width: 670px;
+    height: 620px;
+    position: relative;
+    backdrop-filter: blur(20px);
+}
+
+@media (max-width: 768px) {
+    #loveHeart {
+        width: 100%;
+        max-width: 90vw;
+        height: auto;
+        aspect-ratio: 1;
+    }
+}
+
+#garden {
+    width: 100%;
+    height: 100%;
+}
+
+#elapseClock {
+    text-align: right;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#elapseClock .digit {
+    font-family: "digit";
+    font-size: 36px;
+}
+
+#words {
+    font-family: "sans-serif";
+    width: 500px;
+    font-size: 24px;
+    color: #f5a0a0;
+}
+
+@media (max-width: 768px) {
+    #words {
+        width: 90vw;
+        max-width: 100%;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+}
+
+#messages {
+    display: none;
+}
+
+.clr {
+    color: #ddf2ff;
+}
+
+#loveu {
+    width: 315px;
+    font-size: 21px;
+    text-align: center;
+    display: none;
+    position: absolute;
+    bottom: -191px;
+    left: 52%;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 768px) {
+    #loveu {
+        width: 90vw;
+        position: relative;
+        bottom: auto;
+        left: auto;
+        transform: none;
+    }
+}
+
+.box2 p {
+    margin-top: -15px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.box3 p {
+    margin-top: -15px;
+}
+
+#loveu .signature {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+#clickSound {
+    display: none;
+}
+
+#code {
+    width: 440px;
+    margin-top: 40px !important;
+    height: auto;
+    color: #d8d8d8;
+    font-family: "Consolas", "Monaco", "Bitstream Vera Sans Mono", "Courier New", "sans-serif";
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    #code {
+        width: 100%;
+        max-width: 90vw;
+        margin-top: 20px !important;
+        margin-bottom: 20px;
+        padding: 15px;
+        font-size: 12px;
+        overflow-x: auto;
+        height: auto;
+        line-height: 1.4;
+    }
+}
+
+#code .string {
+    color: #ffb500;
+}
+
+#code .keyword {
+    font-weight: bold;
+}
+
+#code .placeholder {
+    margin-left: 15px;
+}
+
+#code .space {
+    margin-left: 7px;
+}
+
+#code .comments {
+    color: #cac9c9e0;
+}
+
+.oclr a {
+    color: #d8d8d8;
+}
+
+a {
+    color: #6a9955;
+    text-decoration: none;
+}
+
+.comments {
+    color: #6a9955;
+}
+
+.string {
+    color: #ce9178;
+}
+
+.keyword {
+    color: #569cd6;
+}
+
+.placeholder {
+    padding-left: 20px;
+}
+
+#copyright {
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+    color: #8c8c8c;
+}
+
+#errorMsg {
+    width: 100%;
+    text-align: center;
+    font-size: 24px;
+    position: absolute;
+    top: 100px;
+    left: 0;
+}
+
+#copyright a {
+    color: #c9c6c6;
+}
+
+/* Mobile optimizations */
+@media (max-width: 480px) {
+    body {
+        font-size: 11px;
+    }
+    
+    #mainDiv {
+        padding: 10px;
+        min-height: auto;
+    }
+    
+    #content {
+        gap: 15px;
+    }
+    
+    #code, #loveHeart {
+        max-width: 100%;
+    }
+}
+
